@@ -1,0 +1,4 @@
+[
+  {"title":"Synthetic verified-reference example","pay_now":"80.00","was":"100.00","currency":"USD","shipping":"5.00","tax":"0.00","reference_verified":true,"url":"https://example.com/item"},
+  {"title":"Synthetic unverified discount","pay_now":"20.00","was":"100.00","currency":"USD","affiliate":true,"url":"https://example.com/other"}
+]
